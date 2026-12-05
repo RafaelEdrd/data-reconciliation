@@ -1,5 +1,7 @@
 ﻿# Data Reconciliation
 
+[![CI](https://github.com/RafaelEdrd/data-reconciliation/actions/workflows/ci.yml/badge.svg)](https://github.com/RafaelEdrd/data-reconciliation/actions/workflows/ci.yml)
+
 A deterministic CSV reconciliation tool built with Python.
 
 Data Reconciliation compares exports from independent systems using explicit field mappings, data-quality rules and reproducible reports. It is designed for operational reconciliation, where differences must be explainable rather than silently normalized away.
